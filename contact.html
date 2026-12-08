@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Store — CityCare Medical Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="assets/css/citycare.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100" data-page="contact">
+    <div id="publicHeader"></div>
+
+    <main class="flex-grow-1">
+        <section class="cc-page-header">
+            <div class="container">
+                <span class="cc-section-kicker">Store Desk &amp; Directions</span>
+                <h1 id="contactTitle" class="h2 fw-bold mb-2">Contact CityCare Medical Store</h1>
+                <p class="text-muted mb-0">
+                    Reach our pharmacy counter directly by phone, WhatsApp, or email, or view directions to the store.
+                </p>
+            </div>
+        </section>
+
+        <section class="cc-section">
+            <div class="container">
+                <div class="cc-demo-notice d-flex align-items-start gap-2 mb-4" role="note">
+                    <i class="fa-solid fa-circle-info mt-1 flex-shrink-0"></i>
+                    <div><strong>Demo Sample Notice:</strong> All store details, registration numbers, drug licenses, medicines, and prices shown on this website are DEMO SAMPLE DATA for presentation purposes only.</div>
+                </div>
+
+                <div id="contactAlertBox"></div>
+
+                <div class="row g-4">
+                    <div class="col-lg-5">
+                        <div class="cc-card p-4 h-100">
+                            <h2 class="h4 fw-bold mb-3">Contact Information</h2>
+                            <p class="small text-muted mb-4">
+                                For medicine availability verification or pharmacist consultation during store hours, please use the direct channels below.
+                            </p>
+                            <div class="d-grid gap-3">
+                                <div class="p-3 border rounded bg-light">
+                                    <div class="small text-muted mb-1"><i class="fa-solid fa-phone text-success me-1"></i> Phone Number</div>
+                                    <a id="contactPhoneLink" href="tel:+919876543210" class="fw-bold text-dark text-decoration-none fs-6">+91 98765 43210</a>
+                                </div>
+                                <div class="p-3 border rounded bg-light">
+                                    <div class="small text-muted mb-1"><i class="fa-brands fa-whatsapp text-success me-1"></i> WhatsApp Contact</div>
+                                    <a id="contactWaLink" href="https://wa.me/919876543210" target="_blank" rel="noopener" class="fw-bold text-success text-decoration-none">
+                                        Message on WhatsApp (+91 98765 43210) <i class="fa-solid fa-arrow-up-right-from-square ms-1 small"></i>
+                                    </a>
+                                </div>
+                                <div class="p-3 border rounded bg-light">
+                                    <div class="small text-muted mb-1"><i class="fa-regular fa-envelope text-success me-1"></i> Email Address</div>
+                                    <a id="contactEmailLink" href="mailto:info@citycare-demo.in" class="fw-bold text-dark text-decoration-none">info@citycare-demo.in</a>
+                                </div>
+                                <div class="p-3 border rounded bg-light">
+                                    <div class="small text-muted mb-1"><i class="fa-solid fa-location-dot text-success me-1"></i> Full Store Address</div>
+                                    <div id="contactAddressText" class="fw-semibold text-dark small">Gomti Nagar, Lucknow, Uttar Pradesh, India</div>
+                                </div>
+                                <div class="p-3 border rounded bg-light">
+                                    <div class="small text-muted mb-1"><i class="fa-regular fa-clock text-success me-1"></i> Opening Hours</div>
+                                    <div id="contactHoursText" class="fw-semibold text-dark small">Monday – Sunday, 9:00 AM – 10:00 PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="cc-card p-4 h-100 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                    <div>
+                                        <h2 class="h4 fw-bold mb-1">Store Location Map</h2>
+                                        <p id="contactMapAddress" class="small text-muted mb-0">Gomti Nagar, Lucknow, Uttar Pradesh, India</p>
+                                    </div>
+                                    <a id="contactDirectionsBtn" href="#" target="_blank" rel="noopener" class="btn btn-cc-primary btn-sm">
+                                        <i class="fa-solid fa-diamond-turn-right me-1"></i> Open in Google Maps
+                                    </a>
+                                </div>
+                                <div class="border rounded overflow-hidden bg-light mb-3" style="height: 360px;">
+                                    <iframe id="contactMapFrame" title="Store Location Map" width="100%" height="360" style="border:0;" loading="lazy"></iframe>
+                                </div>
+                            </div>
+                            <div class="p-3 bg-light border rounded d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+                                <div class="small text-muted">
+                                    <strong>Pharmacist Desk:</strong> <span id="contactPharmDesk">Amit Sharma (DEMO-UP-2026-001)</span>
+                                </div>
+                                <a id="contactCallNowBtn" href="tel:+919876543210" class="btn btn-cc-outline btn-sm flex-shrink-0">
+                                    <i class="fa-solid fa-phone me-1"></i> Call Store Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- General Store Inquiry Form -->
+                <div class="cc-card p-4 p-lg-5 mt-4">
+                    <div class="row g-4">
+                        <div class="col-lg-4">
+                            <span class="cc-section-kicker">Store Desk Message</span>
+                            <h2 class="h4 fw-bold mb-2">Send a General Inquiry</h2>
+                            <p class="small text-muted mb-3">
+                                Use this form to ask about store timings, directions, or general medicine availability.
+                            </p>
+                            <div class="p-3 bg-light border rounded small text-muted">
+                                <i class="fa-solid fa-shield-halved text-success me-1"></i>
+                                <strong>Privacy Note:</strong> Demo inquiry form only. Do not submit prescriptions, personal medical history, or payment details.
+                            </div>
+                        </div>
+                        <div class="col-lg-8">
+                            <form id="contactInquiryForm" class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="inqName" class="form-label small fw-semibold">Full Name *</label>
+                                    <input type="text" id="inqName" class="form-control" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="inqPhone" class="form-label small fw-semibold">Phone Number *</label>
+                                    <input type="text" id="inqPhone" class="form-control" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="inqEmail" class="form-label small fw-semibold">Email (Optional)</label>
+                                    <input type="email" id="inqEmail" class="form-control">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="inqSubject" class="form-label small fw-semibold">Inquiry Topic *</label>
+                                    <select id="inqSubject" class="form-select" required>
+                                        <option value="Medicine Availability Inquiry">Medicine Availability Inquiry</option>
+                                        <option value="Store Timing & Location">Store Timing &amp; Location</option>
+                                        <option value="Pharmacist Desk Question">Pharmacist Desk Question</option>
+                                        <option value="General Store Feedback">General Store Feedback</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="inqMessage" class="form-label small fw-semibold">Message *</label>
+                                    <textarea id="inqMessage" rows="3" class="form-control" required placeholder="Write your store inquiry here..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-cc-primary">
+                                        <i class="fa-regular fa-paper-plane me-1"></i> Submit Inquiry
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="publicFooter"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/store.js"></script>
+    <script src="assets/js/public.js"></script>
+</body>
+</html>
